@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="دليل تعليمي عن الأمن السيبراني في الكلاود - تعلم كيف تحمي بياناتك">
+    <title>الأمن السيبراني في الكلاود</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁️</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <span>أمن الكلاود</span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav-link active">الرئيسية</a>
+                <a href="#what-is" class="nav-link">وش الأمن السيبراني؟</a>
+                <a href="#cloud-security" class="nav-link">أمن الكلاود</a>
+                <a href="#methods" class="nav-link">طرق الحماية</a>
+                <a href="#threats" class="nav-link">التهديدات</a>
+                <a href="#importance" class="nav-link">ليش مهم؟</a>
+                <a href="#resources" class="nav-link">مصادر</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav" id="mobileNav">
+            <a href="#home" class="nav-link">الرئيسية</a>
+            <a href="#what-is" class="nav-link">وش الأمن السيبراني؟</a>
+            <a href="#cloud-security" class="nav-link">أمن الكلاود</a>
+            <a href="#methods" class="nav-link">طرق الحماية</a>
+            <a href="#threats" class="nav-link">التهديدات</a>
+            <a href="#importance" class="nav-link">ليش مهم؟</a>
+            <a href="#resources" class="nav-link">مصادر</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <span class="hero-badge fade-in">
+                <i class="fas fa-graduation-cap"></i>
+                دليل للمبتدئين
+            </span>
+
+            <div class="hero-icon-wrapper fade-in">
+                <div class="hero-icon">
+                    <i class="fas fa-shield-halved"></i>
+                </div>
+            </div>
+
+            <h1 class="hero-title fade-in">
+                <span>تعلم معنا</span>
+                الأمن السيبراني في الكلاود
+            </h1>
+
+            <p class="hero-description fade-in">
+                أهلاً وسهلاً فيك! هنا بنعلمك كل شي عن الأمن السيبراني وكيف تحمي بياناتك في السحابة. شرح سهل ومبسط يناسب
+                الكل، سواء كنت طالب أو مبتدئ في المجال.
+            </p>
+
+            <div class="hero-stats fade-in">
+                <div class="hero-stat">
+                    <span class="hero-stat-number">6</span>
+                    <span class="hero-stat-label">أقسام تعليمية</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">3</span>
+                    <span class="hero-stat-label">منصات كلاود</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">4</span>
+                    <span class="hero-stat-label">مصادر رسمية</span>
+                </div>
+            </div>
+
+            <a href="#what-is" class="hero-scroll fade-in">
+                <span>ابدأ التعلم</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Section 1: What is Cybersecurity -->
+    <section class="section" id="what-is">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-number">1</div>
+                <h2 class="section-title">وش يعني الأمن السيبراني؟</h2>
+                <p class="section-description">
+                    خلنا نفهم الأساسيات أول، وش الفرق بين الحماية العادية والحماية في الكلاود.
+                </p>
+            </div>
+
+            <!-- Definition Box -->
+            <div class="definition-box fade-in">
+                <h4><i class="fas fa-lightbulb"></i> التعريف ببساطة</h4>
+                <p style="margin:0;">
+                    الأمن السيبراني هو إنك تحمي أجهزتك وشبكاتك وبرامجك وبياناتك من الهاكرز والهجمات الإلكترونية. يعني
+                    تمنع أي واحد يحاول يسرق معلوماتك أو يخرب أنظمتك أو يتلاعب ببياناتك.
+                </p>
+            </div>
+
+            <!-- Key Components -->
+            <h3 class="fade-in" style="margin-bottom: var(--space-5);"><i class="fas fa-puzzle-piece"></i> الأساسيات
+                اللي لازم تعرفها</h3>
+
+            <div class="info-grid stagger-children">
+                <div class="info-card">
+                    <div class="info-card-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h4>حماية البيانات</h4>
+                    <p>تأمين معلوماتك الشخصية والتجارية من السرقة، وهذا يشمل التشفير والباك أب والتحكم بمين يقدر يدخل
+                        على بياناتك.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h4>أمن الشبكات</h4>
+                    <p>حماية شبكتك من الهجمات باستخدام الفايروول وأنظمة كشف الاختراق ومراقبة حركة البيانات اللي تدخل
+                        وتطلع.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h4>إدارة الهوية</h4>
+                    <p>التأكد من هوية المستخدم قبل ما يدخل على النظام، يعني الباسورد والتحقق الثنائي وغيرها من طرق
+                        التأكد.</p>
+                </div>
+            </div>
+
+            <!-- Comparison -->
+            <div class="comparison-wrapper fade-in">
+                <h3 class="comparison-title">
+                    <i class="fas fa-balance-scale"></i>
+                    الفرق بين التقليدي والكلاود
+                </h3>
+
+                <div class="comparison-table">
+                    <div class="comparison-column">
+                        <div class="comparison-header">
+                            <div class="comparison-header-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="comparison-header-text">
+                                <h4>الأمن التقليدي</h4>
+                                <span>On-Premises</span>
+                            </div>
+                        </div>
+                        <div class="comparison-body">
+                            <ul>
+                                <li><i class="fas fa-check"></i>تتحكم في كل شي بنفسك</li>
+                                <li><i class="fas fa-check"></i>السيرفرات عندك في مكان محدد</li>
+                                <li><i class="fas fa-check"></i>فريق أمني داخلي يشتغل معك</li>
+                                <li><i class="fas fa-check"></i>تكاليف عالية من البداية</li>
+                                <li><i class="fas fa-check"></i>لازم تسوي صيانة وتحديثات بنفسك</li>
+                                <li><i class="fas fa-check"></i>صعب تكبر وتتوسع بسرعة</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="comparison-column highlight">
+                        <div class="comparison-header">
+                            <div class="comparison-header-icon">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <div class="comparison-header-text">
+                                <h4>أمن الكلاود</h4>
+                                <span>Cloud Security</span>
+                            </div>
+                        </div>
+                        <div class="comparison-body">
+                            <ul>
+                                <li><i class="fas fa-check"></i>المسؤولية مشتركة بينك وبين مزود الخدمة</li>
+                                <li><i class="fas fa-check"></i>بياناتك موزعة في مراكز بيانات عالمية</li>
+                                <li><i class="fas fa-check"></i>أدوات أمنية متقدمة وجاهزة للاستخدام</li>
+                                <li><i class="fas fa-check"></i>تدفع على قد استخدامك بس</li>
+                                <li><i class="fas fa-check"></i>التحديثات الأمنية أوتوماتيكية</li>
+                                <li><i class="fas fa-check"></i>سهل تكبر وتتوسع بأي وقت</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Cloud Security -->
+    <section class="section section-alt" id="cloud-security">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-number">2</div>
+                <h2 class="section-title">الأمن السيبراني في الكلاود</h2>
+                <p class="section-description">
+                    تعال نشوف كيف الشركات الكبيرة مثل أمازون ومايكروسوفت وقوقل يحمون بياناتك.
+                </p>
+            </div>
+
+            <!-- Cloud Security Definition -->
+            <div class="content-card fade-in" style="margin-bottom: var(--space-10);">
+                <h3 style="display:flex;align-items:center;gap:var(--space-3);margin-bottom:var(--space-4);">
+                    <i class="fas fa-cloud-shield" style="color:var(--primary-500);"></i>
+                    وش يعني أمن الكلاود؟
+                </h3>
+                <p style="margin-bottom:var(--space-4);">
+                    أمن الكلاود هو مجموعة من السياسات والتقنيات والأدوات اللي تحمي بياناتك وتطبيقاتك اللي على السحابة.
+                    يشمل حماية البيانات وهي مخزنة وحماتها وهي تنتقل، وكمان إدارة مين يقدر يدخل عليها.
+                </p>
+                <p style="margin:0;">
+                    اليوم أغلب الشركات تستخدم الكلاود لتخزين بياناتها وتشغيل تطبيقاتها، عشان كذا لازم تفهم كيف تحمي نفسك
+                    فيها.
+                </p>
+            </div>
+
+            <!-- Cloud Providers -->
+            <div class="providers-section">
+                <h3 class="providers-title fade-in">
+                    <i class="fas fa-server"></i>
+                    كيف الحماية في المنصات الكبيرة
+                </h3>
+
+                <div class="providers-grid stagger-children">
+                    <div class="provider-card">
+                        <div class="provider-logo">
+                            <i class="fab fa-aws"></i>
+                        </div>
+                        <h4>Amazon AWS</h4>
+                        <ul class="provider-features">
+                            <li><i class="fas fa-circle"></i>AWS Shield للحماية من هجمات DDoS</li>
+                            <li><i class="fas fa-circle"></i>AWS IAM لإدارة الصلاحيات</li>
+                            <li><i class="fas fa-circle"></i>AWS KMS للتشفير</li>
+                            <li><i class="fas fa-circle"></i>GuardDuty لكشف التهديدات</li>
+                        </ul>
+                    </div>
+
+                    <div class="provider-card">
+                        <div class="provider-logo">
+                            <i class="fab fa-microsoft"></i>
+                        </div>
+                        <h4>Microsoft Azure</h4>
+                        <ul class="provider-features">
+                            <li><i class="fas fa-circle"></i>Azure Security Center</li>
+                            <li><i class="fas fa-circle"></i>Azure Active Directory</li>
+                            <li><i class="fas fa-circle"></i>Key Vault للمفاتيح</li>
+                            <li><i class="fas fa-circle"></i>Azure Sentinel للمراقبة</li>
+                        </ul>
+                    </div>
+
+                    <div class="provider-card">
+                        <div class="provider-logo">
+                            <i class="fab fa-google"></i>
+                        </div>
+                        <h4>Google Cloud</h4>
+                        <ul class="provider-features">
+                            <li><i class="fas fa-circle"></i>Cloud Armor للحماية</li>
+                            <li><i class="fas fa-circle"></i>Cloud IAM للصلاحيات</li>
+                            <li><i class="fas fa-circle"></i>Cloud KMS للتشفير</li>
+                            <li><i class="fas fa-circle"></i>Security Command Center</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shared Responsibility Model -->
+            <div class="responsibility-model fade-in">
+                <h3><i class="fas fa-handshake"></i> نموذج المسؤولية المشتركة</h3>
+                <p>
+                    في الكلاود، المسؤولية مو عليك لحالك! تتقاسم المسؤولية أنت ومزود الخدمة. لازم تفهم مين مسؤول عن وش
+                    عشان تحمي نفسك صح.
+                </p>
+
+                <div class="responsibility-grid">
+                    <div class="responsibility-side customer">
+                        <h4><i class="fas fa-user"></i> مسؤوليتك أنت</h4>
+                        <ul>
+                            <li><i class="fas fa-circle"></i>بياناتك وتشفيرها</li>
+                            <li><i class="fas fa-circle"></i>إدارة الصلاحيات والوصول</li>
+                            <li><i class="fas fa-circle"></i>إعداد تطبيقاتك بشكل آمن</li>
+                            <li><i class="fas fa-circle"></i>إعدادات نظام التشغيل</li>
+                            <li><i class="fas fa-circle"></i>إعدادات الفايروول</li>
+                        </ul>
+                    </div>
+
+                    <div class="responsibility-side provider">
+                        <h4><i class="fas fa-cloud"></i> مسؤولية مزود الخدمة</h4>
+                        <ul>
+                            <li><i class="fas fa-circle"></i>البنية التحتية والأجهزة</li>
+                            <li><i class="fas fa-circle"></i>الشبكة الأساسية</li>
+                            <li><i class="fas fa-circle"></i>أمن مراكز البيانات</li>
+                            <li><i class="fas fa-circle"></i>طبقة الفيرتشوالايزيشن</li>
+                            <li><i class="fas fa-circle"></i>ضمان التشغيل والاستمرارية</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Security Methods -->
+    <section class="section" id="methods">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-number">3</div>
+                <h2 class="section-title">كيف تحمي نفسك؟</h2>
+                <p class="section-description">
+                    هذي أهم الطرق والتقنيات اللي تستخدمها عشان تأمن بيئتك السحابية.
+                </p>
+            </div>
+
+            <div class="methods-list stagger-children">
+                <div class="method-item">
+                    <div class="method-number">1</div>
+                    <div class="method-content">
+                        <h4><i class="fas fa-lock"></i> التشفير (Encryption)</h4>
+                        <p>
+                            يعني تحول بياناتك لشكل مشفر ما يقدر أحد يقرأه إلا بمفتاح خاص. تشفر البيانات وهي مخزنة ووهي
+                            تنتقل. يستخدمون معايير قوية مثل AES-256 وTLS 1.3.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <div class="method-number">2</div>
+                    <div class="method-content">
+                        <h4><i class="fas fa-id-card"></i> إدارة الصلاحيات (IAM)</h4>
+                        <p>
+                            نظام يتحكم بمين يقدر يدخل على وش، ووش يقدر يسوي. القاعدة الذهبية: لا تعطي أحد صلاحيات أكثر
+                            من اللي يحتاجها لشغله.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <div class="method-number">3</div>
+                    <div class="method-content">
+                        <h4><i class="fas fa-mobile-alt"></i> التحقق الثنائي (MFA)</h4>
+                        <p>
+                            يعني مو بس باسورد، لازم طريقة ثانية للتأكد إنك أنت. مثلاً كود على جوالك أو تطبيق مصادقة أو
+                            مفتاح أمني.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <div class="method-number">4</div>
+                    <div class="method-content">
+                        <h4><i class="fas fa-shield-alt"></i> الفايروول وأنظمة كشف الاختراق</h4>
+                        <p>
+                            الفايروول يتحكم في حركة البيانات الداخلة والخارجة. وأنظمة IDS/IPS تراقب وتكتشف أي نشاط مشبوه
+                            وتوقفه.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <div class="method-number">5</div>
+                    <div class="method-content">
+                        <h4><i class="fas fa-hdd"></i> النسخ الاحتياطي (Backup)</h4>
+                        <p>
+                            دايماً سوِّ باك أب لبياناتك في أماكن متعددة. ولازم يكون عندك خطة للتعافي لو صار شي مثل هجمة
+                            رانسوم وير.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <div class="method-number">6</div>
+                    <div class="method-content">
+                        <h4><i class="fas fa-chart-line"></i> المراقبة والتسجيل</h4>
+                        <p>
+                            سجّل كل شي يصير على نظامك عشان تقدر تحلل وتكتشف أي شي غريب. أنظمة SIEM تجمع كل السجلات
+                            وتحللها وتعطيك تنبيهات.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Threats -->
+    <section class="section section-alt" id="threats">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-number">4</div>
+                <h2 class="section-title">التهديدات اللي لازم تنتبه لها</h2>
+                <p class="section-description">
+                    تعال نعرفك على أخطر التهديدات اللي تواجه الكلاود وكيف تتجنبها.
+                </p>
+            </div>
+
+            <div class="threats-grid stagger-children">
+                <div class="threat-item">
+                    <div class="threat-icon">
+                        <i class="fas fa-user-secret"></i>
+                    </div>
+                    <div class="threat-content">
+                        <h4>اختراق الحسابات</h4>
+                        <p>يسرقون بياناتك عن طريق التصيد الاحتيالي (Phishing) أو تجربة باسوردات كثيرة. عشان كذا لازم
+                            تحقق ثنائي وباسورد قوي.</p>
+                    </div>
+                </div>
+
+                <div class="threat-item">
+                    <div class="threat-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <div class="threat-content">
+                        <h4>هجمات DDoS</h4>
+                        <p>يغرقون سيرفراتك بطلبات وهمية كثيرة عشان يوقفون خدماتك ويمنعون المستخدمين الحقيقيين من الدخول.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="threat-item">
+                    <div class="threat-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <div class="threat-content">
+                        <h4>الفيروسات والمالوير</h4>
+                        <p>برامج خبيثة مثل الفيروسات والرانسوم وير وأحصنة طروادة. هدفها سرقة بياناتك أو تخريب نظامك.</p>
+                    </div>
+                </div>
+
+                <div class="threat-item">
+                    <div class="threat-icon">
+                        <i class="fas fa-folder-open"></i>
+                    </div>
+                    <div class="threat-content">
+                        <h4>تسريب البيانات</h4>
+                        <p>بياناتك الحساسة تنكشف للناس بسبب ثغرات أمنية أو إعدادات غلط أو حتى موظف خان الأمانة.</p>
+                    </div>
+                </div>
+
+                <div class="threat-item">
+                    <div class="threat-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <div class="threat-content">
+                        <h4>إعدادات غلط</h4>
+                        <p>كثير من التسريبات تصير بسبب إعدادات غلط، مثلاً تخلي السيرفر مفتوح للكل أو تنسى تفعل التشفير.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="threat-item">
+                    <div class="threat-icon">
+                        <i class="fas fa-user-times"></i>
+                    </div>
+                    <div class="threat-content">
+                        <h4>التهديدات الداخلية</h4>
+                        <p>موظفين يستغلون صلاحياتهم بشكل سيء، سواء عن قصد أو بالغلط. عشان كذا لازم تتحكم بالصلاحيات
+                            وتراقب.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Importance -->
+    <section class="section" id="importance">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-number">5</div>
+                <h2 class="section-title">ليش الأمن السيبراني مهم؟</h2>
+                <p class="section-description">
+                    في عالم كل شي فيه رقمي ومتصل، الأمن السيبراني صار ضرورة مو رفاهية.
+                </p>
+            </div>
+
+            <div class="importance-list stagger-children">
+                <div class="importance-item">
+                    <div class="importance-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="importance-content">
+                        <h4>حماية بياناتك</h4>
+                        <p>تحمي معلوماتك الشخصية وبيانات عملائك وأسرارك التجارية من السرقة والعبث.</p>
+                    </div>
+                </div>
+
+                <div class="importance-item">
+                    <div class="importance-icon">
+                        <i class="fas fa-user-lock"></i>
+                    </div>
+                    <div class="importance-content">
+                        <h4>الحفاظ على الخصوصية</h4>
+                        <p>تضمن إن معلومات عملائك الشخصية تبقى خاصة ولا أحد يقدر يستخدمها بدون إذن.</p>
+                    </div>
+                </div>
+
+                <div class="importance-item">
+                    <div class="importance-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <div class="importance-content">
+                        <h4>استمرارية الشغل</h4>
+                        <p>حتى لو صارت هجمة، يكون عندك خطة تتعافى بسرعة وشغلك ما يتوقف.</p>
+                    </div>
+                </div>
+
+                <div class="importance-item">
+                    <div class="importance-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <div class="importance-content">
+                        <h4>توفير الفلوس</h4>
+                        <p>الاختراقات تكلف كثير! غرامات وتعويضات وسمعة ضايعة. الوقاية أرخص من العلاج.</p>
+                    </div>
+                </div>
+
+                <div class="importance-item">
+                    <div class="importance-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <div class="importance-content">
+                        <h4>الالتزام بالأنظمة</h4>
+                        <p>في قوانين لازم تلتزم فيها مثل GDPR وغيرها. لو ما التزمت، تتعرض لغرامات كبيرة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Resources -->
+    <section class="section section-alt" id="resources">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-number">6</div>
+                <h2 class="section-title">مصادر موثوقة</h2>
+                <p class="section-description">
+                    روابط رسمية لو حبيت تتعمق أكثر في الموضوع.
+                </p>
+            </div>
+
+            <div class="resources-grid stagger-children">
+                <div class="resource-item">
+                    <div class="resource-logo">NIST</div>
+                    <h4>NIST Cybersecurity</h4>
+                    <p>المعهد الوطني الأمريكي للمعايير - عندهم إطار عمل مشهور للأمن السيبراني.</p>
+                    <a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener" class="resource-link">
+                        زور الموقع <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <div class="resource-item">
+                    <div class="resource-logo"><i class="fab fa-aws"></i></div>
+                    <h4>AWS Security</h4>
+                    <p>مركز أمان أمازون - كل شي تحتاجه عن الحماية في AWS.</p>
+                    <a href="https://aws.amazon.com/security/" target="_blank" rel="noopener" class="resource-link">
+                        زور الموقع <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <div class="resource-item">
+                    <div class="resource-logo"><i class="fab fa-microsoft"></i></div>
+                    <h4>Azure Security</h4>
+                    <p>مركز أمان مايكروسوفت - وثائق وأدوات الحماية لـ Azure.</p>
+                    <a href="https://azure.microsoft.com/en-us/explore/security" target="_blank" rel="noopener"
+                        class="resource-link">
+                        زور الموقع <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <div class="resource-item">
+                    <div class="resource-logo"><i class="fab fa-google"></i></div>
+                    <h4>Google Cloud Security</h4>
+                    <p>مركز أمان قوقل - أفضل الممارسات لـ Google Cloud.</p>
+                    <a href="https://cloud.google.com/security" target="_blank" rel="noopener" class="resource-link">
+                        زور الموقع <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <span>أمن الكلاود</span>
+                    </a>
+                    <p>
+                        دليل تعليمي يساعدك تفهم الأمن السيبراني في الكلاود بطريقة سهلة ومبسطة.
+                    </p>
+                </div>
+
+                <div class="footer-links-group">
+                    <div class="footer-section">
+                        <h5>الأقسام</h5>
+                        <ul class="footer-links">
+                            <li><a href="#what-is">وش الأمن السيبراني؟</a></li>
+                            <li><a href="#cloud-security">أمن الكلاود</a></li>
+                            <li><a href="#methods">طرق الحماية</a></li>
+                            <li><a href="#threats">التهديدات</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h5>مصادر خارجية</h5>
+                        <ul class="footer-links">
+                            <li><a href="https://www.nist.gov/cyberframework" target="_blank">NIST Framework</a></li>
+                            <li><a href="https://owasp.org/" target="_blank">OWASP</a></li>
+                            <li><a href="https://www.cisa.gov/" target="_blank">CISA</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 أمن الكلاود - دليل تعليمي</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop" aria-label="رجوع للأعلى">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
